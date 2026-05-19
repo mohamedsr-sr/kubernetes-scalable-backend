@@ -1,36 +1,75 @@
-# Kubernetes Scalable Backend Project
+# 🚀 Build Scalable Backend with Kubernetes
 
-This project demonstrates a scalable backend application deployed on Kubernetes with MongoDB, Ingress, and Horizontal Pod Autoscaling (HPA).
+A scalable backend system deployed using Kubernetes with High Availability, Auto Scaling, MongoDB Replica Set, Ingress, and Dockerized services.
 
 ---
 
-## 🚀 Project Overview
+# 📌 Project Overview
 
-The system consists of:
+This project demonstrates how to build and deploy a scalable backend API using Kubernetes on a cloud provider such as AWS or GCP.
+
+The system includes:
+
+- CRUD REST API
+- Dockerized application
+- Kubernetes Deployment
+- MongoDB Replica Set
+- Horizontal Pod Autoscaler (HPA)
+- Kubernetes Service & Ingress
+- High Availability setup
+- Auto-scaling based on CPU usage
+
+---
+
+# 🏗️ Architecture
+
+## System Components
 
 - Backend API (Node.js / Express)
-- MongoDB database (StatefulSet)
-- Kubernetes Service for internal communication
-- Ingress for external access
-- Horizontal Pod Autoscaler (HPA) for scaling based on CPU usage
-
----
-
-## 🧱 Architecture
-
-- Client → Ingress → Backend Service → Backend Pods → MongoDB StatefulSet
-
----
-
-## ⚙️ Technologies Used
-
-- Kubernetes
+- MongoDB Replica Set (3 Nodes)
 - Docker
-- Node.js / Express
-- MongoDB
-- NGINX Ingress Controller
-- Horizontal Pod Autoscaler (HPA)
+- Kubernetes Cluster
+- Ingress Controller
+- HPA (Horizontal Pod Autoscaler)
 
 ---
 
-## 📁 Project Structure
+# ⚙️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Node.js | Backend Runtime |
+| Express.js | REST API Framework |
+| MongoDB | Database |
+| Docker | Containerization |
+| Kubernetes | Container Orchestration |
+| HPA | Auto Scaling |
+| Ingress | External Access |
+| AWS / GCP | Cloud Provider |
+
+---
+
+# 📂 Project Structure
+
+```bash
+project/
+│
+├── app/
+│   ├── server.js
+│   ├── routes/
+│   ├── controllers/
+│   ├── models/
+│   └── package.json
+│
+├── Dockerfile
+│
+├── k8s/
+│   ├── deployment.yaml
+│   ├── service.yaml
+│   ├── ingress.yaml
+│   ├── hpa.yaml
+│   ├── mongo-statefulset.yaml
+│   ├── mongo-service.yaml
+│   └── pvc.yaml
+│
+└── README.md
